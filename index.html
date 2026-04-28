@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TC Top Class Design & Construction Services Ltd | RC 8221956</title>
+    <meta name="description" content="TC Top Class Design and Construction Services Ltd — Premium architectural design, structural engineering and construction management in Nigeria. RC: 8221956.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="pre-logo">TC <span>TOP</span> CLASS</div>
+            <div class="pre-subtitle">Design & Construction Services Ltd.</div>
+            <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+            <div class="pre-count">0%</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#home" class="nav-logo">
+            <img src="images/logo.png" alt="TC Top Class Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+            <div class="logo-text-fallback" style="display:none">
+                TC <span>TOP</span> CLASS
+                <small>Design & Construction</small>
+            </div>
+        </a>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="https://wa.me/2348145984357?text=Hello%20TC%20Top%20Class%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" class="nav-cta">
+            <i class="fa-brands fa-whatsapp"></i> Get a Quote
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav-close" id="mobileNavClose"><i class="fa-solid fa-xmark"></i></button>
+        <ul>
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#services" class="mobile-link">Services</a></li>
+            <li><a href="#process" class="mobile-link">Process</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+        <a href="https://wa.me/2348145984357" target="_blank" class="mobile-cta"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+    </div>
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+    <!-- ======== HERO ======== -->
+    <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-bg-img" style="background-image: url('images/featured-build.png')"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <div class="line-wrap"><div class="line">Building <span class="gold-text">Visions.</span></div></div>
+                <div class="line-wrap"><div class="line">Crafting <span class="gold-text">Reality.</span></div></div>
+            </h1>
+
+            <p class="hero-desc">Premium architectural design and construction services — from concept drawings to completed structures. Led by a qualified engineer and architect with unmatched precision.</p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary mag-btn">
+                    <span>Explore Portfolio</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-ghost mag-btn">
+                    <span>Start a Project</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll Down</span>
+        </div>
+
+        <div class="hero-stats-bar">
+            <div class="hstat"><span class="hstat-num" data-target="25">0</span><sup>+</sup><p>Completed Projects</p></div>
+            <div class="hstat-div"></div>
+            <div class="hstat"><span class="hstat-num" data-target="5">0</span><sup>+</sup><p>Years Experience</p></div>
+            <div class="hstat-div"></div>
+            <div class="hstat"><span class="hstat-num" data-target="100">0</span><sup>%</sup><p>Satisfaction</p></div>
+            <div class="hstat-div"></div>
+            <div class="hstat"><span class="hstat-num" data-target="3">0</span><sup>+</sup><p>Awards</p></div>
+        </div>
+    </section>
+
+    <!-- ======== MARQUEE TICKER ======== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Architectural Design</span><span class="dot">●</span>
+                <span>Structural Engineering</span><span class="dot">●</span>
+                <span>Construction Management</span><span class="dot">●</span>
+                <span>Interior Design</span><span class="dot">●</span>
+                <span>Site Supervision</span><span class="dot">●</span>
+                <span>3D Visualization</span><span class="dot">●</span>
+                <span>Estate Planning</span><span class="dot">●</span>
+                <span>Renovation & Remodelling</span><span class="dot">●</span>
+                <span>Architectural Design</span><span class="dot">●</span>
+                <span>Structural Engineering</span><span class="dot">●</span>
+                <span>Construction Management</span><span class="dot">●</span>
+                <span>Interior Design</span><span class="dot">●</span>
+                <span>Site Supervision</span><span class="dot">●</span>
+                <span>3D Visualization</span><span class="dot">●</span>
+                <span>Estate Planning</span><span class="dot">●</span>
+                <span>Renovation & Remodelling</span><span class="dot">●</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======== GALLERY SLIDER ======== -->
+    <section class="gallery-slider-section">
+        <div class="gallery-header" data-reveal>
+            <span class="section-tag">Our Work in Action</span>
+            <h2 class="section-heading">Real Projects. <em>Real Results.</em></h2>
+        </div>
+
+        <div class="slider-wrapper">
+            <div class="slider-track" id="sliderTrack">
+                <div class="slide">
+                    <img src="images/townhouse-render.png" alt="Luxury Townhouse Development">
+                    <div class="slide-caption"><span>Luxury Townhouse Development</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/sports-lounge-render.png" alt="All-Season Sports Bar & Lounge">
+                    <div class="slide-caption"><span>All-Season Sports Bar & Lounge</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/site-workers.jpg" alt="Active Construction Site">
+                    <div class="slide-caption"><span>Active Construction Site</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/team-consultation.jpg" alt="On-Site Team Consultation">
+                    <div class="slide-caption"><span>On-Site Team Consultation</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/architect-on-site.jpg" alt="Architect Site Assessment">
+                    <div class="slide-caption"><span>Architect Site Assessment</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/blueprint-review.jpg" alt="Blueprint & Planning Review">
+                    <div class="slide-caption"><span>Blueprint & Planning Review</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/residential-construction.png" alt="Residential Construction Progress">
+                    <div class="slide-caption"><span>Residential Construction Progress</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/studio-architect.jpg" alt="Architectural Planning Session">
+                    <div class="slide-caption"><span>Architectural Planning Session</span></div>
+                </div>
+                <div class="slide">
+                    <img src="images/estate-development.png" alt="Estate Development Project">
+                    <div class="slide-caption"><span>Estate Development Project</span></div>
+                </div>
+            </div>
+
+            <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next" id="sliderNext" aria-label="Next">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- ======== ABOUT ======== -->
+    <section id="about" class="about">
+        <div class="about-visual">
+            <div class="about-img-main">
+                <img src="images/townhouse-render.png" alt="Modern luxury townhouse render">
+            </div>
+            <div class="about-img-accent">
+                <img src="images/sports-lounge-render.png" alt="Sports complex render">
+            </div>
+            <div class="cert-badge">
+                <i class="fa-solid fa-certificate"></i>
+                <div>
+                    <strong>CAC Certified</strong>
+                    <small>RC: 8221956</small>
+                </div>
+            </div>
+            <div class="exp-badge">
+                <span>5<sup>+</sup></span>
+                <p>Years of Experience<br>and Excellence</p>
+            </div>
+        </div>
+
+        <div class="about-content" data-reveal>
+            <span class="section-tag">Who We Are</span>
+            <h2 class="section-heading">Mastering the Art of <em>Structure & Design</em></h2>
+            <p class="about-lead">TC Top Class Design and Construction Services Ltd is a CAC-incorporated firm (RC: 8221956) delivering world-class architectural design and construction solutions across Nigeria.</p>
+            <p class="about-body">Led by a distinguished engineer and architect, we transform blueprints into breathtaking structures — residential estates, commercial complexes, sports facilities and beyond. Every project is a testament to precision, innovation, and excellence.</p>
+
+            <div class="about-features">
+                <div class="af-item"><i class="fa-solid fa-check-circle"></i><span>CAC Incorporated Company</span></div>
+                <div class="af-item"><i class="fa-solid fa-check-circle"></i><span>Professional Engineer & Architect</span></div>
+                <div class="af-item"><i class="fa-solid fa-check-circle"></i><span>End-to-End Project Delivery</span></div>
+                <div class="af-item"><i class="fa-solid fa-check-circle"></i><span>On-Time, On-Budget Guarantee</span></div>
+            </div>
+
+            <div class="about-actions">
+                <a href="#contact" class="btn-primary mag-btn"><span>Start Your Project</span><i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#projects" class="text-link">View Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== SERVICES ======== -->
+    <section id="services" class="services">
+        <div class="section-header" data-reveal>
+            <span class="section-tag light">What We Offer</span>
+            <h2 class="section-heading light">Comprehensive <em>Construction Solutions</em></h2>
+            <p class="section-sub">From concept to completion, we handle every phase of your project with industry-leading expertise.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="svc-card" data-reveal-stagger>
+                <div class="svc-num">01</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-drafting-compass"></i></div>
+                <h3>Architectural Design</h3>
+                <p>Innovative, functional, and aesthetically stunning designs. From concept sketches to detailed construction drawings and 3D visualizations.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+            <div class="svc-card featured" data-reveal-stagger>
+                <div class="svc-num">02</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-helmet-safety"></i></div>
+                <h3>Structural Engineering</h3>
+                <p>Rigorous engineering analysis ensuring safety, stability, and longevity. We calculate load-bearing, foundation design, and structural integrity.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+            <div class="svc-card" data-reveal-stagger>
+                <div class="svc-num">03</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-building"></i></div>
+                <h3>Construction Management</h3>
+                <p>End-to-end project execution — supervising skilled workers, managing timelines, and ensuring every brick is laid to perfection.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+            <div class="svc-card" data-reveal-stagger>
+                <div class="svc-num">04</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-paintbrush"></i></div>
+                <h3>Interior Design</h3>
+                <p>Transform spaces into extraordinary environments. We craft interiors that blend luxury, functionality and your personal style.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+            <div class="svc-card" data-reveal-stagger>
+                <div class="svc-num">05</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-map"></i></div>
+                <h3>Estate & Site Planning</h3>
+                <p>Comprehensive master planning for estates, housing developments and sports facilities — delivered from survey to handover.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+            <div class="svc-card" data-reveal-stagger>
+                <div class="svc-num">06</div>
+                <div class="svc-icon-wrap"><i class="fa-solid fa-rotate"></i></div>
+                <h3>Renovation & Remodelling</h3>
+                <p>Revitalize existing structures with modern upgrades. From facade improvements to complete internal overhauls.</p>
+                <div class="svc-hover-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== PROCESS ======== -->
+    <section id="process" class="process">
+        <div class="section-header" data-reveal>
+            <span class="section-tag">How We Work</span>
+            <h2 class="section-heading">Our <em>Proven Process</em></h2>
+        </div>
+
+        <div class="process-track">
+            <div class="process-line"></div>
+            <div class="process-step" data-reveal-stagger>
+                <div class="pstep-num">01</div>
+                <div class="pstep-body">
+                    <i class="fa-solid fa-comments"></i>
+                    <h4>Consultation</h4>
+                    <p>We listen to your vision, goals and budget. Our team assesses the site and translates your ideas into an achievable plan.</p>
+                </div>
+            </div>
+            <div class="process-step" data-reveal-stagger>
+                <div class="pstep-num">02</div>
+                <div class="pstep-body">
+                    <i class="fa-solid fa-pencil-ruler"></i>
+                    <h4>Design & Planning</h4>
+                    <p>Our architects produce detailed drawings, 3D renders and BOQ estimates. You approve every detail before work begins.</p>
+                </div>
+            </div>
+            <div class="process-step" data-reveal-stagger>
+                <div class="pstep-num">03</div>
+                <div class="pstep-body">
+                    <i class="fa-solid fa-hard-hat"></i>
+                    <h4>Construction</h4>
+                    <p>Skilled workers build your project under close supervision, with regular progress updates and site inspections.</p>
+                </div>
+            </div>
+            <div class="process-step" data-reveal-stagger>
+                <div class="pstep-num">04</div>
+                <div class="pstep-body">
+                    <i class="fa-solid fa-key"></i>
+                    <h4>Handover</h4>
+                    <p>We deliver a completed, quality-checked structure — on time and within budget — and provide full post-completion support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== PROJECTS ======== -->
+    <section id="projects" class="projects">
+        <div class="projects-header" data-reveal>
+            <div>
+                <span class="section-tag">Our Portfolio</span>
+                <h2 class="section-heading">Featured <em>Projects</em></h2>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+            <div class="proj-card large" data-reveal-stagger>
+                <div class="proj-img"><img src="images/townhouse-render.png" alt="Modern Luxury Townhouses"></div>
+                <div class="proj-overlay">
+                    <span class="proj-cat">Residential Architecture</span>
+                    <h3>Modern Luxury Townhouses</h3>
+                    <p>Contemporary multi-unit residential development with premium finishes.</p>
+                    <div class="proj-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+            </div>
+            <div class="proj-card" data-reveal-stagger>
+                <div class="proj-img"><img src="images/sports-lounge-render.png" alt="Sports Complex"></div>
+                <div class="proj-overlay">
+                    <span class="proj-cat">Commercial & Sports</span>
+                    <h3>All-Season Sports Bar & Lounge</h3>
+                    <p>Integrated sports complex with football pitch and lounge facilities.</p>
+                    <div class="proj-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+            </div>
+            <div class="proj-card" data-reveal-stagger>
+                <div class="proj-img"><img src="images/residential-construction.png" alt="Residential Construction"></div>
+                <div class="proj-overlay">
+                    <span class="proj-cat">Foundation & Blockwork</span>
+                    <h3>Premium Residential Build</h3>
+                    <p>Structural foundation and masonry work for a high-spec family residence.</p>
+                    <div class="proj-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+            </div>
+            <div class="proj-card" data-reveal-stagger>
+                <div class="proj-img"><img src="images/estate-development.png" alt="Estate Project"></div>
+                <div class="proj-overlay">
+                    <span class="proj-cat">Estate Planning</span>
+                    <h3>Mixed-Use Estate Development</h3>
+                    <p>Master-planned community featuring residential and commercial units.</p>
+                    <div class="proj-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== WHY US ======== -->
+    <section class="why-us">
+        <div class="why-content" data-reveal>
+            <span class="section-tag light">Why Choose Us</span>
+            <h2 class="section-heading light">The <em>TC Top Class</em> Difference</h2>
+            <p class="section-sub light">We don't just build structures — we build legacies. Every project is driven by passion, precision, and professional integrity.</p>
+        </div>
+
+        <div class="why-grid">
+            <div class="why-card" data-reveal-stagger>
+                <div class="why-icon"><i class="fa-solid fa-award"></i></div>
+                <h4>CAC Certified & Compliant</h4>
+                <p>Fully registered under Nigeria's Companies and Allied Matters Act 2020. Tax ID: 32750906-0001. You deal with a legitimate, accountable company.</p>
+            </div>
+            <div class="why-card" data-reveal-stagger>
+                <div class="why-icon"><i class="fa-solid fa-user-tie"></i></div>
+                <h4>Expert Leadership</h4>
+                <p>Founded and led by a qualified engineer and architect who personally oversees every project — not a manager, but a hands-on professional.</p>
+            </div>
+            <div class="why-card" data-reveal-stagger>
+                <div class="why-icon"><i class="fa-solid fa-clock"></i></div>
+                <h4>On-Time Delivery</h4>
+                <p>We commit to project timelines and honour them. Rigorous scheduling and milestone tracking keeps your build on track, every time.</p>
+            </div>
+            <div class="why-card" data-reveal-stagger>
+                <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h4>Guaranteed Quality</h4>
+                <p>Premium materials, skilled artisans, and thorough quality checks at every construction phase — delivering structures built to last.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== CREDENTIALS ======== -->
+    <section class="credentials">
+        <div class="cred-left" data-reveal>
+            <span class="section-tag">Verified & Trusted</span>
+            <h2 class="section-heading">Officially <em>Registered & Certified</em></h2>
+            <p class="cred-desc">TC Top Class Design and Construction Services Ltd is a fully incorporated company under the Federal Republic of Nigeria's Corporate Affairs Commission — giving you total peace of mind when you hire us.</p>
+
+            <div class="cred-details">
+                <div class="cred-row">
+                    <i class="fa-solid fa-id-card"></i>
+                    <div>
+                        <strong>Company Registration No.</strong>
+                        <span>RC: 8221956</span>
+                    </div>
+                </div>
+                <div class="cred-row">
+                    <i class="fa-solid fa-receipt"></i>
+                    <div>
+                        <strong>Tax Identification Number</strong>
+                        <span>TIN: 32750906-0001</span>
+                    </div>
+                </div>
+                <div class="cred-row">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <strong>Date of Incorporation</strong>
+                        <span>29th January, 2025 — Abuja</span>
+                    </div>
+                </div>
+                <div class="cred-row">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <div>
+                        <strong>Incorporated Under</strong>
+                        <span>Companies and Allied Matters Act 2020</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cred-right" data-reveal>
+            <div class="cert-frame">
+                <div class="cert-label">Certificate of Incorporation</div>
+                <img src="images/cert.png" alt="CAC Certificate of Incorporation — TC Top Class Design and Construction Services Ltd" class="cert-img">
+                <div class="cert-shine"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== CTA / CONTACT ======== -->
+    <section id="contact" class="cta-section">
+        <div class="cta-bg" style="background-image: url('images/site-workers.jpg')"></div>
+        <div class="cta-overlay"></div>
+        <div class="cta-content" data-reveal>
+            <span class="section-tag light">Let's Build Together</span>
+            <h2>Ready to Turn Your Vision<br>Into <em>Reality?</em></h2>
+            <p>Consult with our lead engineer and architect today. Tell us your project — we'll handle every detail from blueprint to handover.</p>
+
+            <div class="cta-actions">
+                <a href="https://wa.me/2348145984357?text=Hello%20TC%20Top%20Class%20Design%20and%20Construction%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" class="btn-whatsapp mag-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Chat on WhatsApp</span>
+                </a>
+                <a href="mailto:info@tctopclass.com" class="btn-ghost-light mag-btn">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Send an Email</span>
+                </a>
+            </div>
+
+            <div class="cta-info">
+                <div class="ci"><i class="fa-solid fa-location-dot"></i><span>Abakaliki, Ebonyi State, Nigeria</span></div>
+                <div class="ci"><i class="fa-solid fa-building-columns"></i><span>RC: 8221956 | TIN: 32750906-0001</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="ft-brand">
+                <div class="ft-logo">TC <span>TOP</span> CLASS</div>
+                <p>Design and Construction Services Ltd.</p>
+                <p class="ft-rc">RC: 8221956</p>
+                <div class="ft-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/2348145984357" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="ft-links">
+                <h5>Navigation</h5>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">Our Process</a></li>
+                    <li><a href="#projects">Portfolio</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-links">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="#services">Architectural Design</a></li>
+                    <li><a href="#services">Structural Engineering</a></li>
+                    <li><a href="#services">Construction Management</a></li>
+                    <li><a href="#services">Interior Design</a></li>
+                    <li><a href="#services">Estate Planning</a></li>
+                </ul>
+            </div>
+
+            <div class="ft-contact">
+                <h5>Contact</h5>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Abakaliki, Ebonyi State, Nigeria</li>
+                    <li><i class="fa-solid fa-phone"></i> +234 814 598 4357</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@tctopclass.com</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +234 814 598 4357</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 TC Top Class Design and Construction Services Ltd. All Rights Reserved.</p>
+            <p>Incorporated under the Companies and Allied Matters Act 2020.</p>
+            <p>Built with ❤️ by <a href="https://wa.me/2348122656972" target="_blank" style="color: var(--orange); font-weight: 600; text-decoration: none;">Charsac Technologies</a></p>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <!-- Back to top -->
+    <button class="back-top" id="backTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
